@@ -1,0 +1,14 @@
+C:\Users\student\source\repos\ConsoleAppCFFTask8\ConsoleAppCFFTask8\bin\Debug\net8.0\ConsoleAppCFFTask8.exe
+C:\Users\student\source\repos\ConsoleAppCFFTask8\ConsoleAppCFFTask8\bin\Debug\net8.0\ConsoleAppCFFTask8.deps.json
+C:\Users\student\source\repos\ConsoleAppCFFTask8\ConsoleAppCFFTask8\bin\Debug\net8.0\ConsoleAppCFFTask8.runtimeconfig.json
+C:\Users\student\source\repos\ConsoleAppCFFTask8\ConsoleAppCFFTask8\bin\Debug\net8.0\ConsoleAppCFFTask8.dll
+C:\Users\student\source\repos\ConsoleAppCFFTask8\ConsoleAppCFFTask8\bin\Debug\net8.0\ConsoleAppCFFTask8.pdb
+C:\Users\student\source\repos\ConsoleAppCFFTask8\ConsoleAppCFFTask8\obj\Debug\net8.0\ConsoleAppCFFTask8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\source\repos\ConsoleAppCFFTask8\ConsoleAppCFFTask8\obj\Debug\net8.0\ConsoleAppCFFTask8.AssemblyInfoInputs.cache
+C:\Users\student\source\repos\ConsoleAppCFFTask8\ConsoleAppCFFTask8\obj\Debug\net8.0\ConsoleAppCFFTask8.AssemblyInfo.cs
+C:\Users\student\source\repos\ConsoleAppCFFTask8\ConsoleAppCFFTask8\obj\Debug\net8.0\ConsoleAppCFFTask8.csproj.CoreCompileInputs.cache
+C:\Users\student\source\repos\ConsoleAppCFFTask8\ConsoleAppCFFTask8\obj\Debug\net8.0\ConsoleAppCFFTask8.dll
+C:\Users\student\source\repos\ConsoleAppCFFTask8\ConsoleAppCFFTask8\obj\Debug\net8.0\refint\ConsoleAppCFFTask8.dll
+C:\Users\student\source\repos\ConsoleAppCFFTask8\ConsoleAppCFFTask8\obj\Debug\net8.0\ConsoleAppCFFTask8.pdb
+C:\Users\student\source\repos\ConsoleAppCFFTask8\ConsoleAppCFFTask8\obj\Debug\net8.0\ConsoleAppCFFTask8.genruntimeconfig.cache
+C:\Users\student\source\repos\ConsoleAppCFFTask8\ConsoleAppCFFTask8\obj\Debug\net8.0\ref\ConsoleAppCFFTask8.dll
